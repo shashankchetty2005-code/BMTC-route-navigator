@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Route Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='output.css') }}">
+</head>
+
+<body>
+
+  <div class="output-wrapper">
+
+    <div class="output-card">
+
+      <h2>Best Route:</h2>
+      <div class="platform-route">
+
+  {% for p in nodes %}
+      {% set pnum = p|string|replace(" ", "")|int %}
+
+      {% if 1 <= pnum <= 11 %}
+          {% set colorClass = "platform-green" %}
+      {% elif 12 <= pnum <= 16 %}
+          {% set colorClass = "platform-orange" %}
+      {% elif 17 <= pnum <= 23 %}
+          {% set colorClass = "platform-blue" %}
+      {% elif 24 <= pnum <= 32 %}
+          {% set colorClass = "platform-darkblue" %}
+      {% else %}
+          {% set colorClass = "platform-blue" %}
+      {% endif %}
+
+      <div class="platform-circle {{ colorClass }}">{{ p }}</div>
+
+      {% if not loop.last %}
+        <span class="arrow">→</span>
+      {% endif %}
+  {% endfor %}
+
+</div>
+
+
+
+      <h2>Bus Numbers:</h2>
+      <div class="bus-box-container">
+  {% for bus in bus_routes %}
+    <span class="bus-box">{{ bus }}</span>
+  {% endfor %}
+</div>
+
+
+      <h2>Map Path:</h2>
+      <img src="data:image/png;base64,{{ image_b64 }}" class="map-image">
+
+      <br><br>
+
+      <!-- 👇 This is the ONLY go back button you want -->
+      <a href="/" class="go-back-btn">← Go Back</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

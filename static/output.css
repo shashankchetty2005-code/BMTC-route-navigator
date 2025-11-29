@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.output-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.output-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+.map-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.go-back-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #1976d2;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.go-back-btn:hover {
+  background: #1259a4;
+}
+/* PLATFORM ROUTE DISPLAY */
+.platform-route {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.platform-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+/* PLATFORM COLORS */
+.platform-green { background: #2ecc71; }    /* 1–11 */
+.platform-orange { background: #e67e22; }   /* 12–16 */
+.platform-blue { background: #3498db; }     /* 17–23 */
+.platform-darkblue { background: #1f3b73; } /* 24–32 */
+
+.arrow {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* BUS NUMBER BOXES */
+.bus-box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.bus-box {
+  background: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #ddd;
+}

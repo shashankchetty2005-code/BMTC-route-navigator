@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navigate - BMTC</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='input.css') }}">
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <div class="card-center">
+      <img src="{{ url_for('static', filename='bus.png') }}" class="bus-icon">
+
+      <h2>Welcome back, Guest…</h2>
+
+      <form action="/navigate" method="POST">
+
+        <div class="form-group">
+          <label for="startPoint">Start Point</label>
+          <select id="startPoint" name="startPoint" required>
+            <option value="">Select Starting Point</option>
+            <option value="101">Terminal 1</option>
+            <option value="102">Terminal 2</option>
+            <option value="103">Under pass</option>
+            <option value="104">KSRTC Bus Stand</option>
+            <option value="105">Metro Station</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="destination">Destination</label>
+          <input type="text" id="destination" name="destination"
+       placeholder="Enter your destination" autocomplete="off" required>
+
+        <ul id="suggest-box" class="suggest-list"></ul>
+
+        </div>
+
+        <button type="submit" class="btn-navigate">Navigate →</button>
+
+      </form>
+
+    </div>
+  </div>
+  <script>
+const inputBox = document.getElementById("destination");
+const suggestBox = document.getElementById("suggest-box");
+
+inputBox.addEventListener("input", async () => {
+    const q = inputBox.value.trim();
+    if (!q) {
+        suggestBox.innerHTML = "";
+        return;
+    }
+
+    const res = await fetch(`/suggest?q=${encodeURIComponent(q)}`);
+    const suggestions = await res.json();
+
+    suggestBox.innerHTML = suggestions
+        .map(s => `<li class="s-item">${s}</li>`)
+        .join("");
+});
+
+suggestBox.addEventListener("click", (e) => {
+    if (e.target.classList.contains("s-item")) {
+        inputBox.value = e.target.innerText;
+        suggestBox.innerHTML = "";
+    }
+});
+</script>
+
+</body>
+</html>

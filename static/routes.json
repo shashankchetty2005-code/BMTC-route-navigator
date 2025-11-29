@@ -1,0 +1,2097 @@
+[
+  {
+  "busroute_no": "145",
+  "Destination": "Neelasandra",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "146",
+  "Destination": "Vivek Nagar",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "302A",
+  "Destination": "Babusaab Palya",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "302B",
+  "Destination": "Banasawadi",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "300H",
+  "Destination": "KR Puram",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "301F",
+  "Destination": "TC Palya",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "215N",
+  "Destination": "Anjanapura",
+  "platform_no": "12"
+},
+{
+  "busroute_no": "12",
+  "Destination": "Banashankari",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "KBS5H",
+  "Destination": "Haragalli",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "210E",
+  "Destination": "Uttarahalli",
+  "platform_no": "12"
+},
+{
+  "busroute_no": "365P",
+  "Destination": "Anekal",
+  "platform_no": "16"
+},
+{
+  "busroute_no": "365",
+  "Destination": "Bannerghatta National Park",
+  "platform_no": "16"
+},
+{
+  "busroute_no": "365D",
+  "Destination": "Bilavaradahalli",
+  "platform_no": "16"
+},
+{
+  "busroute_no": "365Q",
+  "Destination": "Chikkakammanahalli",
+  "platform_no": "16"
+},
+{
+  "busroute_no": "365J",
+  "Destination": "Jigani APC Circle",
+  "platform_no": "16"
+},
+{
+  "busroute_no": "273C",
+  "Destination": "Jalahalli Cross",
+  "platform_no": "25"
+},
+{
+  "busroute_no": "266T",
+  "Destination": "Lakshmipura",
+  "platform_no": "25"
+},
+{
+  "busroute_no": "273",
+  "Destination": "Peenya 2nd Stage",
+  "platform_no": "24"
+},
+{
+  "busroute_no": "271C",
+  "Destination": "Singapura",
+  "platform_no": "25"
+},
+{
+  "busroute_no": "276",
+  "Destination": "Vidyaranyapura",
+  "platform_no": "24"
+},
+{
+  "busroute_no": "45B",
+  "Destination": "Bhuwaneswarinagara",
+  "platform_no": "8"
+},
+{
+  "busroute_no": "45F",
+  "Destination": "Channamanakere Achukattu",
+  "platform_no": "8"
+},
+{
+  "busroute_no": "45E",
+  "Destination": "Channamanakere Achukattu Via Water Tank",
+  "platform_no": "8"
+},
+{
+  "busroute_no": "45G",
+  "Destination": "House Building Cooperative Society Layout",
+  "platform_no": "8"
+},
+{
+  "busroute_no": "45H",
+  "Destination": "Shiraganahalli",
+  "platform_no": "8"
+},
+{
+  "busroute_no": "210P",
+  "Destination": "Chikkalasandra",
+  "platform_no": "9"
+},
+{
+  "busroute_no": "210N",
+  "Destination": "Poorna Pragya Layout",
+  "platform_no": "9"
+},
+{
+  "busroute_no": "210O",
+  "Destination": "Srinagara",
+  "platform_no": "9"
+},
+{
+  "busroute_no": "210N",
+  "Destination": "Uttarahalli",
+  "platform_no": "9"
+},
+{
+  "busroute_no": "36A",
+  "Destination": "Avalahalli BDA Park",
+  "platform_no": "10"
+},
+{
+  "busroute_no": "36B",
+  "Destination": "Bhuvaneshwarinagara",
+  "platform_no": "10"
+},
+{
+  "busroute_no": "36",
+  "Destination": "Shivanahalli",
+  "platform_no": "10"
+},
+{
+  "busroute_no": "43A",
+  "Destination": "Vivekanandanagar",
+  "platform_no": "3"
+},
+{
+  "busroute_no": "80R",
+  "Destination": "Dr. Rajkumar Samadhi",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "80B",
+  "Destination": "Jai Maruthi Nagar",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "252H",
+  "Destination": "Laggere",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "80",
+  "Destination": "Mahalakshmi Layout",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "252F",
+  "Destination": "Peenya 2nd Stage",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "80G",
+  "Destination": "Rajajinagar 5th Block",
+  "platform_no": "7"
+},
+{
+  "busroute_no": "289S",
+  "Destination": "Bagalur,Hebbala",
+  "platform_no": "26"
+},
+{
+  "busroute_no": "289M",
+  "Destination": "Devanahalli,Hebbala",
+  "platform_no": "26"
+},
+{
+  "busroute_no": "V-285M",
+  "Destination": "DoddaBallapura",
+  "platform_no": "26"
+},
+{
+  "busroute_no": "286A",
+  "Destination": "Hebbala",
+  "platform_no": "26"
+},
+{
+  "busroute_no": "266F",
+  "Destination": "Lakshmipura",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "288D",
+  "Destination": "Kodigehalli",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "288H",
+  "Destination": "Kodigehalli",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "289",
+  "Destination": "Vaderahalli",
+  "platform_no": "28"
+},
+{
+  "busroute_no": "289B",
+  "Destination": "Vijayapura",
+  "platform_no": "28"
+},
+{
+  "busroute_no": "295B",
+  "Destination": "Bagalur",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "295",
+  "Destination": "Byrathi",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "295AC",
+  "Destination": "Do",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "295A",
+  "Destination": "Dodda Gubbi",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "292C",
+  "Destination": "Gantaganahalli",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "292A",
+  "Destination": "Kannur",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "295ZA",
+  "Destination": "Mylanahalli",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "296A",
+  "Destination": "Vagata",
+  "platform_no": "21"
+},
+{
+  "busroute_no": "304Z",
+  "Destination": "Chikka Thirupathi",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "305D",
+  "Destination": "Channasandra Via ITPL",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "305S",
+  "Destination": "Kadugodi Bus Station",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "KBS13K",
+  "Destination": "Varthur",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "356M",
+  "Destination": "Anekal",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "356",
+  "Destination": "Attibele",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "356K",
+  "Destination": "Attibele",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "EXP 356KA",
+  "Destination": "Attibele",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "360K",
+  "Destination": "Attibele",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "V-360B",
+  "Destination": "Attibele",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "KBS5C",
+  "Destination": "Chandapura",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "KBS5E",
+  "Destination": "Anekal",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "KBS5A",
+  "Destination": "Anekal",
+  "platform_no": "15"
+},
+{
+  "busroute_no": "138",
+  "Destination": "Jeevanbheemanagara",
+  "platform_no": "18"
+},
+{
+  "busroute_no": "314H",
+  "Destination": "HAL",
+  "platform_no": "18"
+},
+{
+  "busroute_no": "314D",
+  "Destination": "New BEL Road",
+  "platform_no": "18"
+},
+{
+  "busroute_no": "364C",
+  "Destination": "BTM Layout",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "214M",
+  "Destination": "Byrasandra",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "215H",
+  "Destination": "Jayanagar 4th Block",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "25B",
+  "Destination": "Jayanagar 4th Block",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "21",
+  "Destination": "Jayanagar 9th Block",
+  "platform_no": "13"
+},
+{
+  "busroute_no": "V-25A",
+  "Destination": "Jayanagar 8th Block",
+  "platform_no": "13"
+},
+{
+  "busroute_no": "171",
+  "Destination": "Koramangala",
+  "platform_no": "14"
+},
+{
+  "busroute_no": "171G",
+  "Destination": "Koramangala",
+  "platform_no": "14"
+},
+{
+  "busroute_no": "340A",
+  "Destination": "HSR BDA Junction",
+  "platform_no": "14"
+},
+{
+  "busroute_no": "316B",
+  "Destination": "Budigere",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "317G",
+  "Destination": "Chennasandra",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "317A",
+  "Destination": "Hoskote Bus Stand",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "315",
+  "Destination": "KR Pura Via BrigadeCross",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "315MF",
+  "Destination": "KrishnarajPura Via ITI Hospital",
+  "platform_no": "31"
+},
+{
+  "busroute_no": "210A",
+  "Destination": "ISKCON Temple",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "15E",
+  "Destination": "Maruthi Mandir",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "214M",
+  "Destination": "Muniswamynayakanapalya",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "210R",
+  "Destination": "Vasantpur",
+  "platform_no": "11"
+},
+{
+  "busroute_no": "245D",
+  "Destination": "Bettahalli",
+  "platform_no": "3"
+},
+{
+  "busroute_no": "245M",
+  "Destination": "Kadabagere",
+  "platform_no": "3"
+},
+{
+  "busroute_no": "243L",
+  "Destination": "Kenchanapura",
+  "platform_no": "3"
+},
+{
+  "busroute_no": "241B",
+  "Destination": "Bhuvaneshwarinagar",
+  "platform_no": "4"
+},
+{
+  "busroute_no": "241A",
+  "Destination": "Bhuvaneshwarinagar",
+  "platform_no": "4"
+},
+{
+  "busroute_no": "240D",
+  "Destination": "Kadabagere",
+  "platform_no": "4"
+},
+{
+  "busroute_no": "245F",
+  "Destination": "Byadarahalli",
+  "platform_no": "4A"
+},
+{
+  "busroute_no": "243U",
+  "Destination": "Bhadragere Gutta",
+  "platform_no": "4A"
+},
+{
+  "busroute_no": "245Q",
+  "Destination": "Hunnigere",
+  "platform_no": "4A"
+},
+{
+  "busroute_no": "243N",
+  "Destination": "Lingadeeranahalli",
+  "platform_no": "4B"
+},
+{
+  "busroute_no": "241Q",
+  "Destination": "Muniswamynagar",
+  "platform_no": "4B"
+},
+{
+  "busroute_no": "265B",
+  "Destination": "Tigalarapalya",
+  "platform_no": "4B"
+},
+{
+  "busroute_no": "332A",
+  "Destination": "Balagere",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "333C",
+  "Destination": "Basanagappa Layout",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "329H",
+  "Destination": "Bellikere",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "V-335E",
+  "Destination": "Hoskote",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "KBS11",
+  "Destination": "Kadugodi Bus Station",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "KBS1K",
+  "Destination": "Kadugodi Bus Station",
+  "platform_no": "30"
+},
+{
+  "busroute_no": "238C",
+  "Destination": "Bande Maramma Bus Station",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "235K",
+  "Destination": "Dodda Basti",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "234C",
+  "Destination": "Gnana Bharathi",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238U",
+  "Destination": "Jnana Jyothi Nagar",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238M",
+  "Destination": "Nagarabhavi Circle",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238U",
+  "Destination": "Narsapura",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238U",
+  "Destination": "Nagarabhavi BDA Complex",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238U",
+  "Destination": "Shiraganahalli",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "238C",
+  "Destination": "Ullal Upanagara",
+  "platform_no": "2"
+},
+{
+  "busroute_no": "226N",
+  "Destination": "BEML 5th Stage",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "EXP 29N",
+  "Destination": "BEML 5th Stage",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "218A",
+  "Destination": "Kambipura",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "227A",
+  "Destination": "Kengeri",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "227RA",
+  "Destination": "Sri Venkata Saligrama Temple",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "226L",
+  "Destination": "Vasanthapura",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "V-226WL",
+  "Destination": "V-Block",
+  "platform_no": "19"
+},
+{
+  "busroute_no": "88",
+  "Destination": "Basaveshwara Nagar Bus Stand",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "96B",
+  "Destination": "BEML Layout",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "89C",
+  "Destination": "Kamalanagara",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "96A",
+  "Destination": "Kamalanagara",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "96F",
+  "Destination": "Kaverinagara Bus Stand",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "96E",
+  "Destination": "Kempegowda Bus Station Via Malleshwaram",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "96G",
+  "Destination": "Shankarnagar",
+  "platform_no": "5"
+},
+{
+  "busroute_no": "89",
+  "Destination": "Basaveshwara Nagar Bus Stand",
+  "platform_no": "6"
+},
+{
+  "busroute_no": "96D",
+  "Destination": "BEML Layout",
+  "platform_no": "6"
+},
+{
+  "busroute_no": "96",
+  "Destination": "Kempegowda Bus Station",
+  "platform_no": "6"
+},
+{
+  "busroute_no": "111C",
+  "Destination": "Kavalbyrasandra",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "111E",
+  "Destination": "Sultanpalya",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "415B",
+  "Destination": "Veerannapalya",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "104",
+  "Destination": "Sadashivanagar",
+  "platform_no": "29"
+},
+{
+  "busroute_no": "342P",
+  "Destination": "Dodda Kannalli",
+  "platform_no": "14"
+},
+{
+  "busroute_no": "342",
+  "Destination": "Sarjapura",
+  "platform_no": "14"
+},
+{
+  "busroute_no": "V-342P",
+  "Destination": "Sarjapura",
+  "platform_no": "14A"
+},
+{
+  "busroute_no": "342F",
+  "Destination": "Sarjapura",
+  "platform_no": "14A"
+},
+{
+  "busroute_no": "126",
+  "Destination": "Jeevanahalli",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "129",
+  "Destination": "Shivajinagar",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "129A",
+  "Destination": "Basavanagudi",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "300W",
+  "Destination": "SMVT Railway Station",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "290J",
+  "Destination": "Mesrthi Palya",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "290",
+  "Destination": "RT Nagar",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "290B",
+  "Destination": "Thanisandra",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "290Q",
+  "Destination": "Thanisandra",
+  "platform_no": "20"
+},
+{
+  "busroute_no": "250A",
+  "Destination": "Chikkabanavara",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "250P",
+  "Destination": "Chikkabanavara Via 8th Mile",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "253J",
+  "Destination": "Dabaspet",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "265A",
+  "Destination": "Hesaraghatta",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "265A",
+  "Destination": "Huskur Village",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "252E",
+  "Destination": "Laggere",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "252",
+  "Destination": "Madhure Temple",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "258C",
+  "Destination": "Peenya 2nd Stage",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "258",
+  "Destination": "Peenya 2nd Stage",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "258M",
+  "Destination": "Thammenahalli",
+  "platform_no": "22"
+},
+{
+  "busroute_no": "258D",
+  "Destination": "Dabaspet",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "258Q",
+  "Destination": "Hesaraghatta",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "258R",
+  "Destination": "Hesaraghatta",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "258Q",
+  "Destination": "Kadabagere",
+  "platform_no": "23"
+},
+{
+  "busroute_no": "61A",
+  "Destination": "Chandra Layout",
+  "platform_no": "1"
+},
+{
+  "busroute_no": "61J",
+  "Destination": "Chandra Layout 1st Stage",
+  "platform_no": "1"
+},
+{
+  "busroute_no": "87",
+  "Destination": "Hampi Nagar",
+  "platform_no": "1"
+},
+{
+  "busroute_no": "238V",
+  "Destination": "Muddinapalya",
+  "platform_no": "1"
+},
+{
+  "busroute_no": "238W",
+  "Destination": "Ullal Upanagara",
+  "platform_no": "1"
+},
+{
+  "busroute_no": "402C",
+  "Destination": "Atturu",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "402",
+  "Destination": "Yelahanka Dairy",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "284D",
+  "Destination": "Yelahanka New Town",
+  "platform_no": "27"
+},
+{
+  "busroute_no": "99B",
+  "Destination": "Chowdeshwari Bus Stand",
+  "platform_no": "24"
+},
+{
+  "busroute_no": "82AR",
+  "Destination": "Mohan Kumar Nagar",
+  "platform_no": "24"
+},
+{
+  "busroute_no": "299",
+  "Destination": "Yeshwanthapura Railway Station",
+  "platform_no": "24"
+},
+{
+  "busroute_no": "99A",
+  "Destination": "Chowdeshwari Bus Stand",
+  "platform_no": "25"
+},
+{
+  "busroute_no": "113",
+  "Destination": "Mahalakshmipuram",
+  "platform_no": "25"
+},
+{
+  "busroute_no": "298",
+  "Destination": "Singapura",
+  "platform_no": "25"
+},
+  {
+    "busroute_no": "316J",
+    "Destination": "Kattu Gollahalli, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "111D",
+    "Destination": "Kaval Byrasandra, Ambedkar College",
+    "platform_no": "25"
+  },
+  {
+    "busroute_no": "89A",
+    "Destination": "Kaveri Nagar, Kuruvarahalli, Modi Hospital",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "336B",
+    "Destination": "Kempapura, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "71",
+    "Destination": "Kempegowda bus station (majestic), Central",
+    "platform_no": "6"
+  },
+  {
+    "busroute_no": "82",
+    "Destination": "Kempegowda bus station (majestic), Central",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "82A",
+    "Destination": "Kempegowda bus station (majestic), Central",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "96",
+    "Destination": "Kempegowda bus station (majestic), Central",
+    "platform_no": "5"
+  },
+  {
+    "busroute_no": "96A",
+    "Destination": "Kempegowda bus station (majestic), Sujatha",
+    "platform_no": "5"
+  },
+  {
+    "busroute_no": "162",
+    "Destination": "Kempegowda bus station (majestic), KG road",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "162A",
+    "Destination": "Kempegowda bus station (majestic), KG road",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "162B",
+    "Destination": "Kempegowda Bus Station, KG road",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "162C",
+    "Destination": "Kempegowda Bus Station, KG road",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "238H",
+    "Destination": "Kempegowda Bus Station, Sujatha",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "264",
+    "Destination": "Kempegowda Bus Station, Central",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "264A",
+    "Destination": "Kempegowda Bus Station, Central",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "265",
+    "Destination": "Kempegowda Bus Station, Central",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "265A",
+    "Destination": "Kempegowda Bus Station, Magadi road",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "275A",
+    "Destination": "Kempegowda Bus Station, Central",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "275B",
+    "Destination": "Kempegowda Bus Station, Magadi road",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "405",
+    "Destination": "Kempegowda Bus Station, Goods Shed",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "35",
+    "Destination": "Kempegowda Nagar Swimming pool",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "241B",
+    "Destination": "Kenchanapura, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "364G",
+    "Destination": "Kenchanahalli, KG road, JC road, lalbagh road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "171C",
+    "Destination": "Kendrya Sadana, BDA Complex, Mission road",
+    "platform_no": "14"
+  },
+    {
+    "busroute_no": "222F",
+    "Destination": "Kengeri KHB Quarters, Goods Shed, RN circle",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "222A",
+    "Destination": "Kengeri Satellite Town, Goods Shed, RN circle",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "317Z",
+    "Destination": "Khaji Hosahalli, KG road, Richmond road, Mayohall",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "86",
+    "Destination": "KHB Colony, Magadi road, Rajajinagar 6th block",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "403A",
+    "Destination": "KHB quarters, Sujatha, Rajajinagar 6th block",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "315T",
+    "Destination": "Kittaganur, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "245J",
+    "Destination": "Kittanahalli, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "288D",
+    "Destination": "Kodigehalli, Anandaro circle, Shivananda circle",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "288G",
+    "Destination": "Kodihalli Canara Bank, Shivananda, Bellary road",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "215K",
+    "Destination": "Konanakunte, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "365C",
+    "Destination": "Koppa, KG road, Mission road, KH road, Wilson garden",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "305D",
+    "Destination": "Koraluru",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "333B",
+    "Destination": "Kundanahalli, Manipal, Murugeshpalya",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "323J",
+    "Destination": "Kuthaganahalli",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "336B",
+    "Destination": "Kempapura",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "306K",
+    "Destination": "KD Hosahalli, MG road, Residency road",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "171G",
+    "Destination": "Koramangla, Koramangla BDA Complex",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "171B",
+    "Destination": "Koramangla 8th block",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "146A",
+    "Destination": "Koramangla Housing Complex",
+    "platform_no": "16"
+  },
+  {
+    "busroute_no": "171H,F",
+    "Destination": "Koramangla Housing Complex",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "215J,R",
+    "Destination": "Kothanoor, KG road, NR road, HB Samaja, MM Industries",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "310",
+    "Destination": "KR Puram, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "315",
+    "Destination": "KR Puram, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "315K",
+    "Destination": "KR Puram, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "215L",
+    "Destination": "Krishna Layout, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "315C",
+    "Destination": "Krishnaihiana Palya, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "347B",
+    "Destination": "Kudlu, KG road, JC road, Lalbagh road, Hosur road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "210U",
+    "Destination": "Kumaraswamy Layout, KG road, NR road",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "15C",
+    "Destination": "Kumaraswamy Layout, KG road, Lalbagh",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "15E",
+    "Destination": "Kumaraswamy Layout, KG road, MM Industries",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "15G",
+    "Destination": "Kumaraswamy Layout 2nd Stage",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "335E",
+    "Destination": "Kundanahalli, KR road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+    {
+    "busroute_no": "89,E",
+    "Destination": "Kubarahalli, GD Naidu Hall, Rajajinagar 1st block, ESI",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "89E",
+    "Destination": "Kubarahalli, JC Nagar, GD Naidu Hall",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "271B",
+    "Destination": "Kuvempu Nagar 2nd Phase, Central",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "25A,D",
+    "Destination": "Kuvempu Nagar (BTM layout), Jayadeva, JC road",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "25F",
+    "Destination": "Kuvempu Nagar (BTM layout) EWS Colony, Jayadeva",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "25B",
+    "Destination": "Kuvempu Nagar (BTM layout) south, Jayadeva",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "252E",
+    "Destination": "Laggere, Malleshwaram, Tata Institute, Tumkur road",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "98E",
+    "Destination": "Lakshmidevi Nagar, Sanjay Gandhi Nagar",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "81",
+    "Destination": "Lakshmi Narayanapura, Prakash Nagar",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "335F",
+    "Destination": "LB Sastri Nagar, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "129C",
+    "Destination": "Lagalstors Home, Vidhanasoudha",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "302K",
+    "Destination": "Lingarajapura, VidhanaSoudha, Cantonment railway station",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "276C",
+    "Destination": "Lottegollahalli, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "98G",
+    "Destination": "Lottegollahalli Railway Colony, Central",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "415A",
+    "Destination": "LR Bande",
+    "platform_no": "24"
+  },
+  {
+    "busroute_no": "226P",
+    "Destination": "M Karena halli, Goods Shed, Mysore road",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "357A",
+    "Destination": "Madivala, JC road, Hosur road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "252C",
+    "Destination": "Machohalli, Central, Malleshwaram, Tata Institute",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "80",
+    "Destination": "Mahalakshmi Layout, Balaji temple, ESI",
+    "platform_no": "6"
+  },
+  {
+    "busroute_no": "244K",
+    "Destination": "Malgala, Sujatha, Rajajinagar 6th block, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "316G",
+    "Destination": "Mandoor, MG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "348A",
+    "Destination": "Mangammana Palya, KG road, Lalbagh",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "257C",
+    "Destination": "Manjunatha Nagar, Central, Malleshwaram",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "266H",
+    "Destination": "Marasandra, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "354C",
+    "Destination": "Marasoor, KR road, JC road, Lalbagh",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "333",
+    "Destination": "Marthahalli, KG road, Richmond road, Lalbagh",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "333R",
+    "Destination": "Marthahalli Bridge, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "61H",
+    "Destination": "Marenahalli, Vijay Nagar, Magadi road",
+    "platform_no": "3"
+  },
+  {
+    "busroute_no": "365B",
+    "Destination": "Malenallasandra",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "57B",
+    "Destination": "MCTC Mysore road bus station",
+    "platform_no": "19A"
+  },
+  {
+    "busroute_no": "273B",
+    "Destination": "Medarahalli, Central, Malleshwaram, Tata Institute",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "15L",
+    "Destination": "Meenaz Nagar, JHBCS Cros, Kadirenahalli Cross",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "280K",
+    "Destination": "Meetaganahalli, Anandrao circle, Shivananda",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "250M",
+    "Destination": "MEI layout, Central, Malleshwaram, Tata Institute",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "290J",
+    "Destination": "Mestri palya, VidhanaSoudha",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "369H",
+    "Destination": "Mico Shramajivi Colony, KG road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "364A",
+    "Destination": "Mico Shramajivi Colony, KG road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "99B",
+    "Destination": "MohanKumar nagar – Yeshwantpur main road",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "333H",
+    "Destination": "Mune Kolalu, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "36D",
+    "Destination": "Muneshwara nagar, Muneshwara block",
+    "platform_no": "10"
+  },
+  {
+    "busroute_no": "43C",
+    "Destination": "Muneshwara Nagar, Disoza nagar",
+    "platform_no": "9"
+  },
+  {
+    "busroute_no": "256C",
+    "Destination": "Muniswamappa layout, Central",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "271K, L",
+    "Destination": "Muthyala Nagar, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "329H",
+    "Destination": "Muttasandra",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "43",
+    "Destination": "Mysore bank colony, Ashram",
+    "platform_no": "9"
+  },
+    {
+    "busroute_no": "405B",
+    "Destination": "Nagadevanahalli, Magadi road, Outer Ring road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "238A",
+    "Destination": "Nagravabhavi, Mudalapalya, Prasanth nagar",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "244C",
+    "Destination": "Nagabhavi 10th block, Sujatha, Rajajinagar 6th block",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "238C",
+    "Destination": "Nagesha Nagenahalli, Cantonment railway station",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "292B",
+    "Destination": "Nagashettihalli, Anandrao circle, Shivananda",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "315N",
+    "Destination": "Nagondanahalli, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "320A",
+    "Destination": "Nagondanahalli, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "210Z",
+    "Destination": "Naidu layout, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "80D, A",
+    "Destination": "Nandini layout, Balaji temple, Rajajinagar 1st block, ESI hospital",
+    "platform_no": "6"
+  },
+  {
+    "busroute_no": "351A",
+    "Destination": "Narayana Ghatta, JC road, Lalbagh road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "365",
+    "Destination": "Bannerghatta National park, KG road, Mission road, KH road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "145",
+    "Destination": "Neelasandra, Philomina",
+    "platform_no": "16"
+  },
+  {
+    "busroute_no": "258B",
+    "Destination": "Nelamangala, Central, Malleshwaram, Tata institute",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "258C",
+    "Destination": "Nelamangala, Central, Malleshwaram, Tata institute",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "406",
+    "Destination": "Nelamangala, Anandrao circle, Shivananda",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "333G",
+    "Destination": "Nellurahalli, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "323F",
+    "Destination": "Nerige, KG road, Richmond road, Mayohall, Old Airport road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "31",
+    "Destination": "NR Colony, Nettakallappa circle, Ramkrishna Ashram",
+    "platform_no": "8"
+  },
+  {
+    "busroute_no": "321D",
+    "Destination": "Nakote, MG road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "238",
+    "Destination": "Nrupathunga Nagar, Mudalapalya",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "364F",
+    "Destination": "Nyanappanahalli, KG road, JC road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "122",
+    "Destination": "Old Byappanahalli, Byappanahalli, Mosque road",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "168F",
+    "Destination": "Old Gurappanapalya, Gurappanapalya",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "12B",
+    "Destination": "Padmanabhanagar, Banashankari 2nd stage, Nanda talkies",
+    "platform_no": "11"
+  },
+  {
+    "busroute_no": "12C",
+    "Destination": "Padmanabhanagar, Mini Zoo, MM Industries",
+    "platform_no": "11"
+  },
+  {
+    "busroute_no": "235E",
+    "Destination": "Papareddy Palya, NR road, Royan circle",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "279K",
+    "Destination": "Patelappa Layout, Anandrao circle, Shivananda",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "271K",
+    "Destination": "Pattabhinagar, Malleshwaram, Mathikere",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "KSRTC",
+    "Destination": "Pichaguntarahalli",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "319G",
+    "Destination": "Parrandur Agrahara, Nr road, Richmond",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "252",
+    "Destination": "Peenya 2nd stage, Nr road, KG road, Central",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "252F",
+    "Destination": "Peenya 2nd stage, Sujatha, Ram mandir, ESI",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "261",
+    "Destination": "Peenya 2nd stage, Bashyam nagar, Milk Colony",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "273, 273D",
+    "Destination": "Peenya 2nd stage, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "305Q",
+    "Destination": "Picha Guntara Halli, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "85",
+    "Destination": "Prakash Nagar, Central Deviah Park",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "383A",
+    "Destination": "Pujena Agrahara, Richmond",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "78",
+    "Destination": "Rajaji Nagar 1st block, ESI, Sujatha",
+    "platform_no": "6"
+  },
+  {
+    "busroute_no": "252D",
+    "Destination": "Rajani farm, Central, Malleshwaram, IISC (Tata Institute)",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "251B",
+    "Destination": "Rajankunte, Central, Malleshwaram",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "252H",
+    "Destination": "Rajiv Gandhi Nagar, Sujatha, Ram mandir",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "98B",
+    "Destination": "Rajmahal Vilas 2nd stage",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "269",
+    "Destination": "Ramachandrapura, KG road, Central",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "315L",
+    "Destination": "Ramamurthy Nagar, KG road, Richmond road, Ulsoor",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "370E",
+    "Destination": "Ramanayakana Doddi, KG road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "235D",
+    "Destination": "Ramasandra, Outer ring road, Nagarbhavi circle, Mudalapalya",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "315J",
+    "Destination": "Rampura, KG road, Richmond, Mayohall, Ulsoor",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "353",
+    "Destination": "Ramkrishnapura",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "346E",
+    "Destination": "Rayasandra",
+    "platform_no": "17"
+  },
+    {
+    "busroute_no": "250L",
+    "Destination": "Ravindra Nagar, Central, Malleshwaram, IISC (Tata Institute)",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "291H",
+    "Destination": "RK Hegde Nagar, Vidhana Soudha",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "104",
+    "Destination": "Sadashiva Nagar, Vyalikaval, Central",
+    "platform_no": "24"
+  },
+  {
+    "busroute_no": "288F",
+    "Destination": "Shankara Nagar, Anandrao circle, Shivananda",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "365B",
+    "Destination": "Sakalwara, KG road, Mission road, KH road, Wilson garden",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "61B",
+    "Destination": "Saraswathi Nagar, Prasanth Nagar, Vijay Nagar",
+    "platform_no": "3"
+  },
+  {
+    "busroute_no": "342F",
+    "Destination": "Sarjapur, KG road, Lalbagh road, Lalbagh main gate",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "315F",
+    "Destination": "Seegehalli, KG road, Richmond road, Mayohall, Ulsoor",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "333N",
+    "Destination": "Seetharam Palya, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "225J",
+    "Destination": "Shakthi Hill Resorts, Goods Shed, Royan circle",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "80E",
+    "Destination": "Shankar nagar, Mahalakshmi layout, Balaji temple",
+    "platform_no": "6"
+  },
+  {
+    "busroute_no": "96G",
+    "Destination": "Shankar nagar bus station, Kamala nagar",
+    "platform_no": "5"
+  },
+  {
+    "busroute_no": "315P",
+    "Destination": "Shanthi layout, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "369D",
+    "Destination": "Shanthiniketan layout, KG road, Mission road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "365E",
+    "Destination": "Shanubhoganahalli, KG road, Mission road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "146B",
+    "Destination": "Shinivagilu, Ejipura, Vannarpet, Austin town",
+    "platform_no": "16"
+  },
+  {
+    "busroute_no": "129",
+    "Destination": "Shivajinagar bus station, GPO, KG road",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "316M",
+    "Destination": "Singahalli, KG road, Richmond road, Mayohall, Ulsoor",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "271C",
+    "Destination": "Singapura, Central, Malleshwaram, IISC (Tata Institute)",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "211B",
+    "Destination": "Somanahalli, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "271G",
+    "Destination": "Somashettahalli, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "347E",
+    "Destination": "Somasundara Palya, KG road, JC road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "305S",
+    "Destination": "Soukya Hospital, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "235F",
+    "Destination": "Sports Authority of India (SAI)",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "36",
+    "Destination": "Srinagar, Hanumath Nagar, Sajjan rao circle",
+    "platform_no": "10"
+  },
+  {
+    "busroute_no": "215G",
+    "Destination": "Sreenivagilu, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "343C",
+    "Destination": "Sriram Nagar, KG road, JC road, Lalbagh road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "335A",
+    "Destination": "Sri Sathya Sai Hospital, KG road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "246B",
+    "Destination": "Sri Gandada kaval, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "237A",
+    "Destination": "Srinivasa Nagar, Prasanth Nagar, Vijay nagar",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "355A",
+    "Destination": "Srirampura, KG road, JC road, Lalbagh road, Dairy circle",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "315A",
+    "Destination": "Suddaguntepalya, KG road, Richmond road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "298N",
+    "Destination": "Sulebele, Anandrao circle, Shivananda, Bellary circle",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "235D",
+    "Destination": "Sulikere",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "114C",
+    "Destination": "Sultan palya, Dinnur road, RT nagar",
+    "platform_no": "25"
+  },
+  {
+    "busroute_no": "240D",
+    "Destination": "Sunkada Katte, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "242C",
+    "Destination": "Sunkada Katte, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "80G",
+    "Destination": "Swathantra Yodhara Nagar",
+    "platform_no": "7"
+  },
+  {
+    "busroute_no": "335A",
+    "Destination": "Sathya Sai Baba Hospital",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "346",
+    "Destination": "Shikari palya",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "315C",
+    "Destination": "Sadananda Nagar",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "305M",
+    "Destination": "Tarabanahalli, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "279C",
+    "Destination": "Tata Nagar, Anandrao circle, Shivananda, Bellary road",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "356A",
+    "Destination": "Tattanahalli, KG road, JC road, Lalbagh road, Dairy circle",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "25J",
+    "Destination": "Tavarekere, Jayadeva Hospital, Carmel Convent",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "168D",
+    "Destination": "Tavarekere, Dairy circle, Wilson garden, Lalbagh",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "242B",
+    "Destination": "Tavarekere, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "348, 348K",
+    "Destination": "Teacher’s colony, KG road, JC road, Lalbagh road",
+    "platform_no": "15"
+  },
+  {
+    "busroute_no": "87J",
+    "Destination": "Telecom layout, Hampi nagar, Pipeline road, Magadi road",
+    "platform_no": "1"
+  },
+  {
+    "busroute_no": "290M",
+    "Destination": "Telecom Layout, KG road, Vidhana Soudha",
+    "platform_no": "23"
+  },
+  {
+    "busroute_no": "301F",
+    "Destination": "Tambuchetty palya (TC palya), KG road, Vidhana Soudha",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "250B",
+    "Destination": "Thammenahalli, Central Malleshwaram",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "290B",
+    "Destination": "Thanisandra, KG road, Vidhana Soudha, Cantonment Railway Station",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "381",
+    "Destination": "Thimmasandra, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "250J, 250B",
+    "Destination": "Thota Guddada Halli, Central, IISC (Tata Institute)",
+    "platform_no": "20"
+  },
+  {
+    "busroute_no": "31E",
+    "Destination": "Thyagaraja Nagar, Nettakallapa",
+    "platform_no": "8"
+  },
+  {
+    "busroute_no": "243D, 265B",
+    "Destination": "Tigalarapalya, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "58",
+    "Destination": "Timber yard layout, Mysore road",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "226J",
+    "Destination": "Thimmapppanapalya",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "315W",
+    "Destination": "Udaya Nagar, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+    {
+    "busroute_no": "234E",
+    "Destination": "Ullal Satellite Town, KG road, NR road, Royan circle",
+    "platform_no": "19"
+  },
+  {
+    "busroute_no": "210N",
+    "Destination": "Uttarhalli, KG road, NR road, Ramkrishna Ashram, TR Nagar",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "211J",
+    "Destination": "Vaderahalli, KG road, NR road, HB Samaja",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "328F",
+    "Destination": "Valepura, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "334D",
+    "Destination": "Varthur, KG road, Richmond road, Mayohall, Old Airport road",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "210E",
+    "Destination": "Vasanthapura, KG road, NR road, SB Samaja, Nanda",
+    "platform_no": "12"
+  },
+  {
+    "busroute_no": "271E",
+    "Destination": "Veera Sagara, Central, Malleshwaram, IISC (Tata Institute)",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "43D",
+    "Destination": "Veerabhadra Nagar, Hosakerahalli Cross, Sita Circle",
+    "platform_no": "9"
+  },
+  {
+    "busroute_no": "171D",
+    "Destination": "Venkatapura BDA complex, BMTC bus depot, Dairy circle",
+    "platform_no": "14"
+  },
+  {
+    "busroute_no": "98F",
+    "Destination": "Vidhana Soudha Nagar, Sanjay Gandhi Nagar",
+    "platform_no": "21"
+  },
+  {
+    "busroute_no": "269B, 275D, 276",
+    "Destination": "Vidyaranyapura, Central, Malleshwaram",
+    "platform_no": "22"
+  },
+  {
+    "busroute_no": "314D",
+    "Destination": "Vignana Nagar, KG road, Richmond road, Mayohall, Ulsoor",
+    "platform_no": "18"
+  },
+  {
+    "busroute_no": "365D",
+    "Destination": "Vigneshwara Nagar, Magadi road",
+    "platform_no": "4"
+  },
+  {
+    "busroute_no": "364V",
+    "Destination": "Vijaya bank Layout, KG road, JC road",
+    "platform_no": "13"
+  },
+  {
+    "busroute_no": "61",
+    "Destination": "Vijay Nagar, Magadi road",
+    "platform_no": "2"
+  },
+  {
+    "busroute_no": "61D",
+    "Destination": "Vijay Nagar, Magadi road",
+    "platform_no": "3"
+  },
+  {
+    "busroute_no": "87, 87A, 87C",
+    "Destination": "Vijay Nagar East, Hampi nagar, Pipeline road",
+    "platform_no": "1"
+  },
+  {
+    "busroute_no": "61E",
+    "Destination": "Vijay Nagar, Maruthi Mandir",
+    "platform_no": "3"
+  },
+  {
+    "busroute_no": "315G, 315H",
+    "Destination": "Vijanapura, KG road, Richmond road, Mayohall",
+    "platform_no": "17"
+  },
+  {
+    "busroute_no": "54E",
+    "Destination": "Vinayaka Nagar, Mysore road, NR road, KG road",
+    "platform_no": "19A"
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,151 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Soft, modern, smooth background */
+    background: linear-gradient(135deg, #d8f3ff, #e8eaff);
+
+    /* Slight subtle texture using opacity */
+    background-blend-mode: soft-light;
+}
+
+
+
+/* MAIN SQUARE CARD */
+.card-center {
+    width: 550px;
+    height: 550px;
+    background: linear-gradient(135deg, #028f9b, #0d7bd2);
+    padding: 20px 40px;
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover Effect */
+.card-center:hover {
+    transform: translateY(-8px);                     /* slight lift */
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.35);     /* stronger shadow */
+    cursor: pointer;                                 /* optional */
+}
+
+
+
+/* TITLE */
+.card-center h2 {
+    margin-top: top;            /* Moves heading UP */
+    margin-bottom: 90px;         
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 26px;
+}
+
+/* LABEL (bigger than placeholder) */
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 19px;       /* Bigger */
+    color: #ffffff;
+}
+
+/* INPUT + SELECT FIELD */
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-size: 18px;
+    outline: none;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* DROPDOWN VISIBLE TEXT */
+select option {
+    color: #000000 !important;
+    background: #ffffff !important;
+}
+
+/* BUTTON */
+.btn-navigate {
+    width: 100%;
+    padding: 14px;
+    margin-top: auto;             /* Push button to bottom of the square */
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(90deg, #7b2ff7, #f107a3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-navigate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+    opacity: 0.95;
+}
+
+/* Hide back button */
+.btn-back { display: none; }
+.bus-icon {
+    width: 430px;               /* adjust size */
+    height: auto;
+    display: block;
+    margin: -40px auto -50px;   /* top | left-right | bottom spacing */
+}
+.suggest-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    position: absolute;
+    width: 82%;
+    backdrop-filter: blur(6px);
+    max-height: 180px;
+    overflow-y: auto;
+    z-index: 2000;
+}
+
+.s-item {
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.s-item:hover {
+    background: rgba(255,255,255,0.25);
+}
